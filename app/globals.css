@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --tv-bg: #0b0e11;
+  --tv-panel: #131722;
+  --tv-elevated: #1e222d;
+  --tv-border: #2a2e39;
+  --tv-text: #e6e9ef;
+  --tv-muted: #8b93a7;
+  --tv-bull: #089981;
+  --tv-bear: #f23645;
+}
+
+* {
+  border-color: #2a2e39;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--tv-bg);
+  color: var(--tv-text);
+  font-feature-settings: "tnum" 1, "cv05" 1;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* TradingView-style numeric alignment: numbers never jump on updates. */
+.num,
+.tabular,
+table,
+input[type="number"] {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e11;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2e39;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4050;
+}
+
+::selection {
+  background: rgba(41, 98, 255, 0.35);
+}
+
+:focus-visible {
+  outline: 1px solid #2962ff;
+  outline-offset: 1px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.panel {
+  background-color: var(--tv-panel);
+  border: 1px solid var(--tv-border);
+}
+
+.hairline {
+  border-bottom: 1px solid #2a2e39;
+}
+
+.grid-noise {
+  background-image:
+    linear-gradient(to right, rgba(42, 46, 57, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(42, 46, 57, 0.28) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.scroll-shadow {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2e39 transparent;
+}
+
+@keyframes livePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(8, 153, 129, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(8, 153, 129, 0);
+  }
+}
+
+.live-dot {
+  animation: livePulse 2s ease-out infinite;
+}
+
+.tradingview-widget-container iframe {
+  border: 0;
+}

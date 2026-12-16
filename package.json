@@ -1,0 +1,35 @@
+{
+  "name": "signal-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "US equity signal & watchlist dashboard (TradingView-style). Analytical research tool, not investment advice.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint app components hooks lib services engine scripts",
+    "typecheck": "tsc --noEmit",
+    "test:engine": "tsx scripts/test-engine.ts && tsx scripts/test-fundamentals.ts"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.3",
+    "@opennextjs/cloudflare": "1.20.12",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.4.6",
+    "next": "^16.4.6",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "wrangler": "4.148.0"
+  }
+}
